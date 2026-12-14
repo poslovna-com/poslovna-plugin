@@ -5,8 +5,10 @@ description: Use when answering questions about Croatian companies, sole traders
 
 # Croatian business registers
 
-The `poslovna` MCP server reads the Croatian registers. Seven tools; this file is about
-**choosing between them and reading the answers correctly**, which is where the mistakes are.
+The `poslovna` MCP server reads the Croatian registers. The table below covers the tools most
+questions need, not all of them — `tools/list` is the full set for your account, and it changes.
+This file is about **choosing between them and reading the answers correctly**, which is where
+the mistakes are.
 
 ## Pick the tool by the shape of the question
 
